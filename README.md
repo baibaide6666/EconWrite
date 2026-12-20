@@ -7,7 +7,7 @@
 
 **由几位在北美攻读 Economics、Business 和 Computer Science 的博士生共同开发。**
 
-**English summary:** EconWrite is an open-source workflow for drafting Chinese empirical economics papers. Given a title, it produces a structured research-design draft—question, mechanisms, identification, data and variable definitions, and empty table shells (no fabricated results). Given a title plus your empirical results, it integrates your results into a full draft. It is built by a group of PhD students in Economics, Business, and Computer Science across North America, and is intended for learning, teaching, and early-stage drafting—not for replacing data, reading, or judgment.
+**English summary:** EconWrite is a workflow for drafting Chinese empirical economics papers. Given a title, it produces a structured research-design draft—question, mechanisms, identification, data and variable definitions, and empty table shells (no fabricated results). Given a title plus your empirical results, it integrates your results into a full draft. It is built by a group of PhD students in Economics, Business, and Computer Science across North America, and is intended for learning, teaching, and early-stage drafting—not for replacing data, reading, or judgment.
 
 [Demo](examples/minimum-wage-did.pdf) · [Contributing](#contributing) · [Roadmap](#roadmap)
 
