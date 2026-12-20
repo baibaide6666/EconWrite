@@ -158,5 +158,7 @@ flowchart LR
 
 ## Star / 分享
 
+项目地址：https://github.com/baibaide6666/EconWrite
+
 如果这个项目对你有帮助，欢迎 Star、Fork、转发给需要的同学和老师。  
 也欢迎告诉我们：你最希望它先支持哪个领域、哪种方法。
